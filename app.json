@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "AegisLink",
+    "slug": "AegisLink",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#121212"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#121212"
+      },
+      "package": "com.anonymous.AegisLink",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_ADVERTISE",
+        "BLUETOOTH_CONNECT"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AQ.Ab8RN6JeQltFj7Y63ZbKf2yce1J4ZZav-Bw1mT2w7ZpjgUWNfQ"
+        }
+      }
+    },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "isServer": false,
+          "neverForLocation": false
+        }
+      ],
+      "expo-location"
+    ]
+  }
+}
